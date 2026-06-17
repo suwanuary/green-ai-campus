@@ -1,0 +1,1590 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>그린AI캠퍼스 | 울산 AI 전문교육기관</title>
+<meta name="description" content="울산 AI 전문교육기관 그린AI캠퍼스. 수업 첫날부터 결과물을 만드는 실전형 AI 교육. 국비 100% 무료 지원, 평균 80% 취업률, 2,400명 이상 수료." />
+<meta property="og:title" content="그린AI캠퍼스 | 울산 AI 전문교육기관" />
+<meta property="og:description" content="AI는 도구가 아닙니다. 당신의 가능성입니다. 수업 첫날부터 결과물을 만드는 실전형 AI 교육." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+<style>
+:root{
+  /* 메인 컬러 */
+  --primary:#2D8CE6;
+  --primary-light:#5BAEF5;
+  --primary-lighter:#8FCBFF;
+  --primary-dark:#1B6FC4;
+  --primary-glow:rgba(45,140,230,0.45);
+
+  /* 다크 섹션 */
+  --dark:#0A0E17;
+  --dark-2:#0F1623;
+  --dark-3:#161F30;
+  --dark-card:#131C2C;
+  --dark-line:rgba(255,255,255,0.10);
+  --dark-line-soft:rgba(255,255,255,0.06);
+  --on-dark:#EAF1FB;
+  --on-dark-sub:#9DB0CC;
+  --on-dark-faint:#6B7B98;
+
+  /* 라이트 섹션 */
+  --light:#FFFFFF;
+  --light-2:#F4F8FD;
+  --light-3:#EAF1FA;
+  --light-line:#E2EAF3;
+  --on-light:#0E1726;
+  --on-light-sub:#52617A;
+
+  --radius-xl:28px;
+  --radius-lg:20px;
+  --radius-md:14px;
+  --radius-sm:10px;
+  --container:1180px;
+  --shadow-card:0 18px 50px rgba(10,24,60,0.10);
+  --shadow-card-dark:0 24px 60px rgba(0,0,0,0.45);
+  --shadow-btn:0 12px 30px rgba(45,140,230,0.38);
+}
+
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;scrollbar-gutter:stable;}
+body{
+  font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  color:var(--on-light);
+  background:var(--light);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit;}
+button{font-family:inherit;cursor:pointer;border:none;background:none;}
+img{max-width:100%;display:block;}
+ul{list-style:none;}
+
+.container{max-width:var(--container);margin:0 auto;padding:0 24px;}
+
+/* ===== 공통 섹션 ===== */
+.section{padding:110px 0;position:relative;}
+.section--dark{background:var(--dark);color:var(--on-dark);}
+.section--dark-2{background:var(--dark-2);color:var(--on-dark);}
+.section--light{background:var(--light);color:var(--on-light);}
+.section--light-2{background:var(--light-2);color:var(--on-light);}
+
+.eyebrow{
+  display:inline-block;font-size:13px;font-weight:700;letter-spacing:0.18em;
+  text-transform:uppercase;color:var(--primary);margin-bottom:18px;
+}
+.section--dark .eyebrow,.section--dark-2 .eyebrow{color:var(--primary-light);}
+
+.section-head{text-align:center;max-width:720px;margin:0 auto 64px;}
+.section-title{
+  font-size:clamp(28px,4vw,42px);font-weight:800;letter-spacing:-0.02em;
+  line-height:1.25;margin-bottom:18px;
+}
+.section-title .accent{color:var(--primary);}
+.section--dark .section-title .accent,.section--dark-2 .section-title .accent{color:var(--primary-light);}
+.section-desc{font-size:18px;line-height:1.7;color:var(--on-light-sub);}
+.section--dark .section-desc,.section--dark-2 .section-desc{color:var(--on-dark-sub);}
+
+/* ===== 버튼 ===== */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:17px 34px;border-radius:999px;font-size:17px;font-weight:700;
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease;
+  white-space:nowrap;
+}
+.btn--primary{background:var(--primary);color:#fff;box-shadow:var(--shadow-btn);}
+.btn--primary:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(45,140,230,0.5);background:var(--primary-light);}
+.btn--ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,0.3);}
+.btn--ghost:hover{border-color:var(--primary-light);background:rgba(45,140,230,0.12);transform:translateY(-3px);}
+.btn--ghost-dark{background:transparent;color:var(--on-light);border:1.5px solid var(--light-line);}
+.btn--ghost-dark:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-3px);}
+.btn--kakao{background:#FEE500;color:#3C1E1E;}
+.btn--kakao:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(254,229,0,0.4);}
+.btn--lg{padding:19px 42px;font-size:19px;}
+
+/* ===== 스크롤 페이드인 ===== */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.in{opacity:1;transform:none;}
+.reveal[data-d="1"]{transition-delay:.08s;}
+.reveal[data-d="2"]{transition-delay:.16s;}
+.reveal[data-d="3"]{transition-delay:.24s;}
+.reveal[data-d="4"]{transition-delay:.32s;}
+.reveal[data-d="5"]{transition-delay:.40s;}
+
+/* ===== 헤더 ===== */
+.header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:18px 0;transition:background .3s ease,padding .3s ease,box-shadow .3s ease;
+}
+.header.scrolled{background:rgba(10,14,23,0.85);backdrop-filter:blur(14px);padding:12px 0;box-shadow:0 1px 0 var(--dark-line);}
+.header__inner{display:flex;align-items:center;justify-content:space-between;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;color:#fff;}
+.logo__mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));
+  color:#fff;font-weight:900;font-size:18px;box-shadow:0 6px 18px var(--primary-glow);
+}
+.nav{display:flex;align-items:center;gap:34px;}
+.nav a{color:var(--on-dark-sub);font-size:16px;font-weight:600;transition:color .2s;}
+.nav a:hover{color:#fff;}
+.header__cta{padding:12px 24px;font-size:16px;}
+.nav-toggle{display:none;flex-direction:column;gap:5px;padding:8px;}
+.nav-toggle span{width:24px;height:2px;background:#fff;border-radius:2px;transition:.3s;}
+
+/* ===== S1 히어로 ===== */
+.hero{
+  position:relative;min-height:100vh;display:flex;align-items:center;
+  padding:140px 0 90px;background:var(--dark);color:var(--on-dark);overflow:hidden;
+}
+.hero__bg{position:absolute;inset:0;z-index:0;pointer-events:none;}
+.hero__glow{
+  position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;
+}
+.hero__glow--1{width:560px;height:560px;top:-160px;left:-120px;background:radial-gradient(circle,var(--primary),transparent 70%);}
+.hero__glow--2{width:480px;height:480px;bottom:-180px;right:-100px;background:radial-gradient(circle,#1B4E8C,transparent 70%);opacity:.4;}
+.hero__grid{
+  position:absolute;inset:0;opacity:.4;
+  background-image:linear-gradient(rgba(45,140,230,0.07) 1px,transparent 1px),linear-gradient(90deg,rgba(45,140,230,0.07) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(ellipse at 50% 40%,#000 30%,transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 30%,transparent 75%);
+}
+.hero__inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr 0.95fr;gap:60px;align-items:center;width:100%;}
+.hero__badge{
+  display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;
+  background:rgba(45,140,230,0.14);border:1px solid rgba(45,140,230,0.3);
+  font-size:13px;font-weight:700;color:var(--primary-lighter);margin-bottom:26px;
+}
+.hero__badge .dot{width:7px;height:7px;border-radius:50%;background:var(--primary-light);box-shadow:0 0 10px var(--primary-light);}
+.hero h1{
+  font-size:clamp(34px,5.2vw,58px);font-weight:900;line-height:1.18;
+  letter-spacing:-0.03em;margin-bottom:24px;
+}
+.hero h1 .grad{
+  background:linear-gradient(110deg,var(--primary-light),var(--primary-lighter));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+.hero__sub{font-size:19px;line-height:1.7;color:var(--on-dark-sub);margin-bottom:38px;max-width:520px;}
+.hero__cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:48px;}
+.hero__badges{display:flex;gap:14px;flex-wrap:wrap;}
+.trust{
+  display:flex;flex-direction:column;gap:2px;padding:18px 24px;border-radius:var(--radius-md);
+  background:rgba(255,255,255,0.04);border:1px solid var(--dark-line);min-width:140px;
+}
+.trust__num{font-size:28px;font-weight:900;color:#fff;line-height:1;}
+.trust__num .unit{font-size:18px;color:var(--primary-light);}
+.trust__label{font-size:13px;color:var(--on-dark-sub);font-weight:600;}
+
+/* 히어로 비주얼 */
+.hero__visual{
+  position:absolute;top:0;right:0;bottom:0;
+  width:52vw;z-index:1;
+  display:flex;align-items:center;overflow:hidden;
+}
+.hero__panel{
+  position:relative;border-radius:var(--radius-xl);overflow:hidden;
+  background:linear-gradient(160deg,var(--dark-3),var(--dark-2));
+  border:1px solid var(--dark-line);box-shadow:var(--shadow-card-dark);
+  aspect-ratio:4/3.4;
+}
+.hero__panel img{width:100%;height:100%;object-fit:cover;object-position:center;}
+/* 히어로 이미지 - 영역 전체 꽉 채움 */
+.hero__img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+}
+.hero__panel-glow{position:absolute;inset:0;background:radial-gradient(circle at 70% 20%,rgba(45,140,230,0.3),transparent 55%);}
+.hero__panel-content{position:absolute;inset:0;padding:32px;display:flex;flex-direction:column;justify-content:space-between;}
+.mock-window{display:flex;gap:6px;}
+.mock-window span{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,0.18);}
+.mock-window span:first-child{background:#FF5F57;}
+.mock-window span:nth-child(2){background:#FEBC2E;}
+.mock-window span:nth-child(3){background:#28C840;}
+.mock-lines{display:flex;flex-direction:column;gap:14px;}
+.mock-line{height:13px;border-radius:6px;background:rgba(255,255,255,0.08);}
+.mock-line.w70{width:70%;}
+.mock-line.w90{width:90%;}
+.mock-line.w50{width:50%;}
+.mock-line.accent{background:linear-gradient(90deg,var(--primary),transparent);width:60%;}
+.mock-badge{
+  align-self:flex-start;display:inline-flex;align-items:center;gap:8px;
+  padding:10px 18px;border-radius:12px;background:var(--primary);color:#fff;
+  font-weight:700;font-size:14px;box-shadow:0 10px 28px var(--primary-glow);
+}
+.hero__float{
+  position:absolute;padding:14px 20px;border-radius:14px;font-size:13px;font-weight:700;
+  background:rgba(19,28,44,0.92);border:1px solid var(--dark-line);backdrop-filter:blur(8px);
+  box-shadow:0 14px 36px rgba(0,0,0,0.4);display:flex;align-items:center;gap:10px;
+}
+.hero__float .ic{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font-size:16px;background:rgba(45,140,230,0.18);}
+.hero__float--1{top:-18px;left:-26px;animation:floaty 4s ease-in-out infinite;}
+.hero__float--2{bottom:24px;right:-26px;animation:floaty 4s ease-in-out infinite 1.5s;}
+@keyframes floaty{0%,100%{transform:translateY(0);}50%{transform:translateY(-12px);}}
+
+/* ===== S2 효능감 임팩트 (Before/After) ===== */
+.ba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;}
+.ba-card{
+  background:var(--light);border:1px solid var(--light-line);border-radius:var(--radius-lg);
+  padding:24px;box-shadow:var(--shadow-card);transition:transform .3s ease,box-shadow .3s ease;
+}
+.ba-card:hover{transform:translateY(-6px);box-shadow:0 26px 60px rgba(10,24,60,0.14);}
+.ba-card__tag{display:inline-block;font-size:12px;font-weight:700;color:var(--primary);background:var(--light-3);padding:5px 12px;border-radius:999px;margin-bottom:18px;}
+.ba-flow{display:flex;align-items:center;gap:12px;}
+.ba-box{flex:1;display:flex;flex-direction:column;align-items:center;gap:12px;}
+.ba-box__media{
+  width:100%;aspect-ratio:4/5.5;
+  border-radius:var(--radius-md);overflow:hidden;
+  background:#EDEFF2;position:relative;
+}
+.ba-box__media img{width:100%;height:100%;object-fit:cover;display:block;}
+.ba-box__label{
+  font-size:12px;font-weight:700;letter-spacing:.02em;white-space:nowrap;
+  padding:7px 16px;border-radius:999px;
+}
+.ba-box--before .ba-box__label{background:#E8ECF2;color:#6B7688;}
+.ba-box--after .ba-box__label{background:linear-gradient(155deg,var(--primary),var(--primary-dark));color:#fff;box-shadow:0 8px 20px var(--primary-glow);}
+/* png - 흰 카드 배경 + 그림자 + 튀어나오기 */
+.ba-box--pop .ba-box__media{background:#fff;box-shadow:0 16px 44px rgba(10,24,60,0.15);overflow:visible;}
+.ba-box--pop .ba-box__media img{object-fit:contain;transform:scale(1.18);transform-origin:center 42%;}
+.ba-arrow{display:flex;align-items:center;color:var(--primary);font-size:22px;font-weight:900;flex:0 0 auto;}
+.ba-card__caption{margin-top:18px;font-size:16px;font-weight:700;color:var(--on-light);}
+.ba-card__caption span{color:var(--primary);}
+
+/* ===== S3 과정 카드 ===== */
+.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.course-card{
+  background:var(--dark-card);border:1px solid var(--dark-line);border-radius:var(--radius-lg);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease;
+}
+.course-card:hover{transform:translateY(-8px);border-color:rgba(45,140,230,0.5);box-shadow:0 28px 60px rgba(0,0,0,0.5);}
+.course-card__img{
+  aspect-ratio:16/9;position:relative;display:flex;align-items:center;justify-content:center;
+  overflow:hidden;background:#16314F;
+}
+.course-card__img img{width:100%;height:100%;object-fit:cover;display:block;}
+.course-card__img .ph-icon{font-size:46px;position:relative;z-index:2;filter:drop-shadow(0 6px 18px rgba(0,0,0,0.4));}
+.course-card__img .ph-shine{position:absolute;inset:0;}
+.cimg-1{background:linear-gradient(140deg,#1B4E8C,#2D8CE6);}
+.cimg-2{background:linear-gradient(140deg,#16314F,#1B6FC4);}
+.cimg-3{background:linear-gradient(140deg,#243B6B,#3D7BD6);}
+.cimg-4{background:linear-gradient(140deg,#1A4373,#2D8CE6);}
+.cimg-5{background:linear-gradient(140deg,#13294A,#1B6FC4);}
+.cimg-6{background:linear-gradient(140deg,#28406E,#5BAEF5);}
+.course-card__img .ph-shine::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 15%,rgba(255,255,255,0.28),transparent 50%);}
+.course-card__body{padding:24px;display:flex;flex-direction:column;flex:1;}
+.course-card__effect{font-size:15px;font-weight:700;color:var(--primary-lighter);margin-bottom:10px;line-height:1.4;}
+.course-card__name{font-size:20px;font-weight:800;color:#fff;margin-bottom:14px;line-height:1.35;}
+.course-card__meta{display:flex;gap:14px;font-size:13px;color:var(--on-dark-sub);margin-bottom:20px;}
+.course-card__meta b{color:var(--primary-light);font-weight:700;}
+.course-card__cta{
+  margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:13px;border-radius:999px;background:rgba(45,140,230,0.12);
+  border:1px solid rgba(45,140,230,0.32);color:var(--primary-lighter);
+  font-weight:700;font-size:14px;transition:.25s;
+}
+.course-card__cta:hover{background:var(--primary);color:#fff;border-color:var(--primary);}
+
+/* ===== S4 왜 AI 교육인가 (비교) ===== */
+.compare-wrap{display:grid;grid-template-columns:1fr;gap:14px;max-width:880px;margin:0 auto;}
+.compare-head{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.compare-col-title{padding:18px;text-align:center;border-radius:var(--radius-md);font-weight:800;font-size:17px;}
+.compare-col-title--old{background:var(--light-3);color:var(--on-light-sub);}
+.compare-col-title--ai{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;box-shadow:0 14px 34px var(--primary-glow);}
+.compare-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:stretch;}
+.compare-cell{padding:20px 22px;border-radius:var(--radius-md);font-size:15px;line-height:1.5;border:1px solid var(--light-line);background:var(--light);display:flex;align-items:center;gap:14px;}
+/* 원형 아이콘 배지 */
+.compare-cell__icon{
+  flex-shrink:0;width:24px;height:24px;border-radius:50%;
+  display:grid;place-items:center;
+}
+.compare-cell__icon svg{width:13px;height:13px;display:block;}
+.compare-cell--old{color:var(--on-light-sub);}
+.compare-cell--old .compare-cell__icon{background:#E4EAF2;color:#9AA7B8;}
+.compare-cell--ai{color:var(--on-light);font-weight:700;border-color:rgba(45,140,230,0.3);background:var(--light-2);}
+.compare-cell--ai .compare-cell__icon{background:var(--primary);color:#fff;box-shadow:0 4px 10px var(--primary-glow);}
+.compare-cell--ai b{color:var(--primary);font-weight:800;}
+.compare-msg{
+  position:relative;overflow:hidden;
+  margin:40px auto 0;max-width:880px;text-align:center;padding:54px 40px;border-radius:var(--radius-xl);
+  background:#070d1c;color:#fff;
+  box-shadow:0 26px 60px rgba(6,12,30,0.45);
+}
+.compare-msg::before{
+  content:"";position:absolute;inset:0;z-index:0;
+  background-image:url("images/assets/agent-banner-bg.jpg");
+  background-size:cover;background-position:center;
+}
+.compare-msg > *{position:relative;z-index:1;}
+.compare-msg b{color:var(--primary-light);}
+.compare-msg .big{font-size:clamp(22px,2.8vw,30px);font-weight:800;line-height:1.45;text-shadow:0 2px 16px rgba(0,0,0,0.4);}
+
+/* ===== S6 성공 스토리 ===== */
+.story-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto 32px;}
+.stat-card{
+  display:flex;align-items:center;gap:20px;
+  padding:26px 30px;border-radius:var(--radius-lg);
+  background:var(--light);border:1px solid var(--light-line);box-shadow:var(--shadow-card);
+}
+.stat-card__icon{
+  flex-shrink:0;width:72px;height:72px;border-radius:50%;
+  background:var(--light-3);display:grid;place-items:center;overflow:hidden;
+}
+.stat-card__icon img{width:62%;height:62%;object-fit:contain;display:block;}
+.stat-card__text{display:flex;flex-direction:column;gap:4px;}
+.stat-card__num{font-size:clamp(28px,3.4vw,38px);font-weight:900;color:var(--primary);line-height:1;}
+.stat-card__label{font-size:14px;font-weight:600;color:var(--on-light-sub);}
+.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:24px 0 56px;}
+.story-card{padding:30px 28px;border-radius:var(--radius-lg);background:var(--light);border:1px solid var(--light-line);box-shadow:var(--shadow-card);}
+.story-card__quote{font-size:16px;line-height:1.75;color:var(--on-light);margin-bottom:24px;position:relative;padding-top:30px;}
+.story-card__quote::before{content:"“";position:absolute;top:-4px;left:-2px;font-size:54px;color:var(--primary);opacity:.32;font-weight:900;font-family:Georgia,serif;line-height:1;}
+.story-card__person{display:flex;align-items:center;gap:14px;padding-top:22px;border-top:1px solid var(--light-line);}
+.story-card__avatar{
+  width:50px;height:50px;border-radius:50%;flex-shrink:0;overflow:hidden;
+  background:var(--light-3);border:1px solid var(--light-line);
+}
+.story-card__avatar img{width:100%;height:100%;object-fit:cover;display:block;}
+.story-card__name{font-weight:800;font-size:15px;color:var(--on-light);}
+.story-card__role{font-size:13px;color:var(--on-light-sub);}
+.logos{text-align:center;}
+.logos__label{font-size:14px;font-weight:700;color:var(--on-light-sub);margin-bottom:24px;}
+.logos__row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;}
+.logo-chip{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:14px 26px;border-radius:14px;background:var(--light);border:1px solid var(--light-line);
+  font-weight:800;font-size:16px;color:var(--on-light-sub);letter-spacing:-0.01em;transition:.25s;
+  box-shadow:0 6px 18px rgba(10,24,60,0.05);
+}
+.logo-chip::before{
+  content:"";width:22px;height:22px;border-radius:50%;
+  border:2px solid var(--primary-lighter);flex-shrink:0;
+}
+.logo-chip:hover{color:var(--primary);border-color:rgba(45,140,230,0.35);}
+
+/* ===== S7 FAQ ===== */
+.faq-list{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:14px;}
+.faq-item{border:1px solid var(--dark-line);border-radius:var(--radius-md);background:var(--dark-card);overflow:hidden;transition:border-color .25s;}
+.faq-item.active{border-color:rgba(45,140,230,0.4);}
+.faq-question{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:22px 26px;font-size:18px;font-weight:700;color:#fff;text-align:left;
+}
+.faq-icon{
+  flex-shrink:0;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(45,140,230,0.14);color:var(--primary-light);font-size:20px;font-weight:400;
+  transition:transform .3s ease,background .3s ease;
+}
+.faq-item.active .faq-icon{transform:rotate(45deg);background:var(--primary);color:#fff;}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-answer__inner{padding:0 26px 24px;font-size:15px;line-height:1.7;color:var(--on-dark-sub);}
+.faq-item.active .faq-answer{max-height:400px;}
+
+/* ===== S8 최종 CTA ===== */
+.final-cta{
+  position:relative;padding:120px 0;text-align:center;overflow:hidden;
+  background:url('images/graphics/bg_04.webp') center/cover;color:#fff;
+}
+.final-cta__glow{position:absolute;width:600px;height:600px;border-radius:50%;filter:blur(100px);background:radial-gradient(circle,var(--primary-glow),transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);opacity:.6;}
+.final-cta__inner{position:relative;z-index:2;max-width:680px;margin:0 auto;}
+.final-cta h2{font-size:clamp(30px,4.4vw,46px);font-weight:900;letter-spacing:-0.02em;line-height:1.25;margin-bottom:20px;}
+.final-cta h2 .grad{background:linear-gradient(110deg,var(--primary-light),var(--primary-lighter));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+.final-cta p{font-size:18px;color:var(--on-dark-sub);margin-bottom:42px;}
+.final-cta__btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+
+/* ===== 상담 폼 (2단) ===== */
+.consult-shell{
+  position:relative;z-index:2;display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;
+  max-width:1080px;margin:0 auto;
+}
+.consult-info{display:flex;flex-direction:column;justify-content:center;padding:12px 0;}
+.consult-list{display:flex;flex-direction:column;gap:13px;margin-bottom:28px;}
+.consult-list li{display:flex;align-items:center;gap:11px;font-size:15px;font-weight:600;color:var(--on-dark);}
+.consult-list li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--primary-light);box-shadow:0 0 10px var(--primary-glow);flex-shrink:0;}
+.consult-lead{
+  padding:18px 22px;border-radius:var(--radius-md);font-size:15px;font-weight:700;color:#fff;
+  background:rgba(45,140,230,0.12);border:1px solid rgba(45,140,230,0.25);
+}
+
+/* ===== 인터랙티브 그래픽 (좌측) ===== */
+.consult-visual{
+  position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+}
+.cv-title{margin-bottom:24px;text-align:left;}
+.cv-title .eyebrow{color:var(--primary-light);margin-bottom:14px;}
+.cv-title h2{font-size:clamp(24px,3vw,34px);font-weight:800;line-height:1.3;letter-spacing:-0.02em;color:#fff;}
+.cv-title h2 .grad{background:linear-gradient(110deg,var(--primary-light),var(--primary-lighter));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+
+.cv-stage{
+  position:relative;width:100%;aspect-ratio:1/1;max-width:440px;margin:0 0 0 -28px;
+  perspective:800px;
+}
+/* 중심 글로우 오브 (씬 뒤에서 은은하게 호흡) */
+.cv-stage__glow{
+  position:absolute;left:50%;top:48%;width:72%;height:72%;transform:translate(-50%,-50%);
+  border-radius:50%;background:radial-gradient(circle,rgba(45,140,230,0.42),rgba(45,140,230,0) 68%);
+  filter:blur(36px);animation:cvBreathe 4s ease-in-out infinite;pointer-events:none;
+}
+@keyframes cvBreathe{0%,100%{opacity:.4;transform:translate(-50%,-50%) scale(.85);}50%{opacity:.85;transform:translate(-50%,-50%) scale(1.1);}}
+/* 회전하는 외곽 링 (항상 도는 배경 장식) */
+.cv-stage__ring{
+  position:absolute;left:50%;top:48%;width:84%;height:84%;transform:translate(-50%,-50%);
+  border-radius:50%;border:1px dashed rgba(91,174,245,0.16);
+  animation:cvSpin 26s linear infinite;pointer-events:none;
+}
+.cv-stage__ring::after{
+  content:"";position:absolute;left:50%;top:46%;width:58%;height:58%;transform:translate(-50%,-50%);
+  border-radius:50%;border:1px dashed rgba(91,174,245,0.12);
+}
+/* 떠다니는 파티클 */
+.cv-particle{
+  position:absolute;width:5px;height:5px;border-radius:50%;background:#5BAEF5;
+  box-shadow:0 0 8px rgba(91,174,245,0.8);opacity:.5;animation:cvDrift 7s ease-in-out infinite;pointer-events:none;
+}
+.cv-particle.p1{left:18%;top:24%;animation-delay:0s;}
+.cv-particle.p2{left:80%;top:30%;width:4px;height:4px;animation-delay:1.4s;}
+.cv-particle.p3{left:26%;top:74%;width:3px;height:3px;animation-delay:2.6s;}
+.cv-particle.p4{left:78%;top:70%;animation-delay:3.8s;}
+.cv-particle.p5{left:50%;top:16%;width:3px;height:3px;animation-delay:5s;}
+.cv-particle.p6{left:14%;top:50%;width:4px;height:4px;animation-delay:2s;}
+@keyframes cvDrift{0%,100%{transform:translate(0,0);opacity:.3;}50%{transform:translate(8px,-14px);opacity:.9;}}
+/* parallax 래퍼 (마우스 따라 미세하게) */
+.cv-parallax{position:absolute;inset:0;transition:transform .35s ease-out;will-change:transform;}
+.cv-scene{
+  position:absolute;inset:0;display:grid;place-items:center;
+  opacity:0;transform:scale(.86) translateY(16px) rotate(-3deg);
+  transition:opacity .55s cubic-bezier(.2,.8,.25,1),transform .55s cubic-bezier(.2,.8,.25,1);pointer-events:none;
+}
+.cv-scene.active{opacity:1;transform:none;}
+.cv-scene svg{width:72%;height:auto;overflow:visible;filter:drop-shadow(0 8px 24px rgba(45,140,230,0.35));}
+.cv-label{
+  position:absolute;left:0;right:0;bottom:26px;text-align:center;
+  font-size:15px;font-weight:700;color:#fff;opacity:0;transition:opacity .5s ease .1s;
+}
+.cv-scene.active .cv-label{opacity:1;}
+.cv-label span{color:var(--primary-lighter);}
+
+/* 그래픽 애니메이션 */
+@keyframes cvFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-7px);}}
+@keyframes cvPulse{0%,100%{opacity:.35;}50%{opacity:1;}}
+@keyframes cvDash{to{stroke-dashoffset:0;}}
+@keyframes cvSpin{to{transform:rotate(360deg);}}
+.cv-float{animation:cvFloat 3.5s ease-in-out infinite;transform-origin:center;}
+.cv-pulse{animation:cvPulse 2s ease-in-out infinite;}
+.cv-pulse.d1{animation-delay:.3s;}
+.cv-pulse.d2{animation-delay:.6s;}
+.cv-pulse.d3{animation-delay:.9s;}
+.cv-spin{animation:cvSpin 14s linear infinite;transform-origin:center;transform-box:fill-box;}
+@keyframes cvSpinRev{to{transform:rotate(-360deg);}}
+.cv-spin-rev{animation:cvSpinRev 18s linear infinite;transform-origin:center;transform-box:fill-box;}
+.cv-draw{stroke-dasharray:200;stroke-dashoffset:200;animation:cvDash 1.2s ease forwards;}
+@keyframes cvTwinkle{0%,100%{opacity:.5;transform:scale(.82);}50%{opacity:1;transform:scale(1.08);}}
+.cv-twinkle{animation:cvTwinkle 2.4s ease-in-out infinite;transform-origin:100px 100px;}
+
+/* 폼 카드 */
+.form-card{
+  background:#fff;border-radius:var(--radius-xl);padding:38px;box-shadow:0 30px 70px rgba(0,0,0,0.35);
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:20px;}
+.field{display:flex;flex-direction:column;gap:9px;align-items:stretch;text-align:left;}
+.field label{font-size:14px;font-weight:700;color:var(--on-light);text-align:left;}
+.field label .req{color:var(--primary);margin-left:2px;}
+.field input,.field select,.field textarea{
+  width:100%;padding:14px 16px;border:1px solid var(--light-line);border-radius:var(--radius-sm);
+  font-family:inherit;font-size:15px;color:var(--on-light);background:var(--light-2);transition:border-color .2s,box-shadow .2s;
+  text-align:left;
+}
+.field input::placeholder,.field textarea::placeholder{color:#A6B2C4;}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(45,140,230,0.14);background:#fff;
+}
+.field textarea{resize:vertical;min-height:110px;}
+.field--full{margin-bottom:20px;}
+.field-email{display:grid;grid-template-columns:1fr auto 1fr 1fr;gap:8px;align-items:center;}
+.field-email .at{font-weight:700;color:var(--on-light-sub);text-align:center;}
+/* 약관 */
+.agree-box{
+  border:1px solid var(--light-line);border-radius:var(--radius-sm);padding:16px 18px;background:var(--light-2);margin-bottom:22px;
+}
+.agree-head{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;}
+.agree-head label{font-size:14px;font-weight:700;color:var(--on-light);cursor:pointer;display:flex;align-items:center;gap:9px;}
+.agree-head input[type=checkbox]{width:18px;height:18px;accent-color:var(--primary);cursor:pointer;}
+.agree-head .req{color:var(--primary);font-weight:700;font-size:13px;}
+.agree-body{font-size:12.5px;line-height:1.6;color:var(--on-light-sub);margin-top:12px;padding-top:12px;border-top:1px dashed var(--light-line);}
+.agree-body b{color:var(--on-light);font-weight:700;}
+.form-submit{
+  width:100%;padding:17px;border-radius:999px;font-size:18px;font-weight:700;color:#fff;
+  background:linear-gradient(110deg,var(--primary),var(--primary-light));box-shadow:0 12px 30px var(--primary-glow);
+  transition:transform .25s,box-shadow .25s;
+}
+.form-submit:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(45,140,230,0.5);}
+.form-note{text-align:center;font-size:13px;color:var(--on-light-sub);margin-top:16px;}
+
+/* ===== Footer ===== */
+.footer{background:#070A11;color:var(--on-dark-faint);padding:56px 0 40px;}
+.footer__top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px;margin-bottom:36px;padding-bottom:36px;border-bottom:1px solid var(--dark-line-soft);}
+.footer__brand{max-width:340px;}
+.footer__brand .logo{margin-bottom:16px;}
+.footer__brand p{font-size:14px;line-height:1.6;}
+.footer__links{display:flex;gap:60px;flex-wrap:wrap;}
+.footer__col h4{font-size:14px;font-weight:700;color:var(--on-dark-sub);margin-bottom:14px;}
+.footer__col a{display:block;font-size:14px;margin-bottom:10px;transition:color .2s;}
+.footer__col a:hover{color:var(--primary-light);}
+.footer__bottom{font-size:13px;color:var(--on-dark-faint);}
+
+/* ===== F 플로팅 퀵 바 (중앙 알약형) ===== */
+.float-cta{
+  position:fixed;left:50%;bottom:24px;z-index:90;
+  display:flex;align-items:center;gap:12px;
+  padding:12px 14px 12px 30px;border-radius:999px;
+  background:#fff;border:1px solid var(--light-line);
+  box-shadow:0 18px 46px rgba(10,24,60,0.22);
+  width:max-content;max-width:calc(100vw - 36px);
+  transform:translate(-50%,160%);transition:transform .45s cubic-bezier(.2,.85,.25,1);
+}
+.float-cta.show{transform:translate(-50%,0);}
+.float-cta__notice{
+  font-size:16px;font-weight:700;color:var(--on-light);white-space:nowrap;
+  display:flex;align-items:center;gap:7px;padding-right:6px;
+}
+.float-cta__notice .dot{width:7px;height:7px;border-radius:50%;background:#FF4D4D;box-shadow:0 0 8px rgba(255,77,77,.6);}
+.float-cta__btn{padding:15px 26px;font-size:18px;font-weight:700;border-radius:999px;white-space:nowrap;}
+.float-cta__btn--line{background:var(--light-2);color:var(--on-light);border:1px solid var(--light-line);}
+.float-cta__btn--line:hover{border-color:var(--primary);color:var(--primary);}
+.float-cta__btn--primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px var(--primary-glow);}
+.float-cta__btn--primary:hover{background:var(--primary-light);transform:translateY(-2px);}
+
+/* ===== 라이트 테마 오버라이드 (본사이트 톤) ===== */
+/* 밝은 섹션 안의 eyebrow/제목 강조색 */
+.section--light .eyebrow,.section--light-2 .eyebrow{color:var(--primary);}
+.section--light .section-title .accent,.section--light-2 .section-title .accent{color:var(--primary);}
+
+/* 과정 카드 - 흰 카드 */
+.course-card{
+  background:var(--light);border:1px solid var(--light-line);
+  box-shadow:var(--shadow-card);
+}
+.course-card:hover{border-color:rgba(45,140,230,0.45);box-shadow:0 26px 60px rgba(10,24,60,0.16);}
+.course-card__effect{color:var(--primary);}
+.course-card__name{color:var(--on-light);}
+.course-card__meta{color:var(--on-light-sub);}
+.course-card__meta b{color:var(--primary-dark);}
+.course-card__cta{background:rgba(45,140,230,0.08);border-color:rgba(45,140,230,0.28);color:var(--primary-dark);}
+.course-card__cta:hover{background:var(--primary);color:#fff;border-color:var(--primary);}
+
+/* FAQ - 흰 카드 */
+.faq-item{background:var(--light);border:1px solid var(--light-line);}
+.faq-item.active{border-color:rgba(45,140,230,0.4);box-shadow:var(--shadow-card);}
+.faq-question{color:var(--on-light);}
+.faq-icon{background:rgba(45,140,230,0.1);color:var(--primary);}
+.faq-item.active .faq-icon{background:var(--primary);color:#fff;}
+.faq-answer__inner{color:var(--on-light-sub);}
+
+/* 비교 메시지 박스는 다크 유지(포인트) → 그대로 둠 */
+
+/* 헤더: 최상단(다크 히어로 위)일 땐 흰 글씨, 스크롤 후엔 그대로 다크 글래스 */
+/* 히어로 텍스트 영역만 왼쪽으로 이동 */
+@media (min-width: 981px) {
+  .hero__text {
+    transform: translateX(-40px); /* 숫자를 키울수록 더 왼쪽으로 이동합니다 */
+  }
+}
+/* ===== 반응형 ===== */
+@media(max-width:980px){
+  .hero__inner{grid-template-columns:1fr;gap:48px;}
+  .hero__visual{position:static;width:100%;max-width:520px;height:auto;margin:8px auto 0;padding:0 24px;overflow:visible;display:block;}
+  .hero__img{width:100%;height:auto;transform:none;}
+  .ba-grid,.course-grid,.story-grid,.story-stats{grid-template-columns:1fr 1fr;}
+  .feat-grid{grid-template-columns:1fr 1fr;}
+  .consult-shell{grid-template-columns:1fr;gap:36px;}
+  .cv-stage{max-width:320px;margin-left:-12px;}
+}
+@media(max-width:760px){
+  .section{padding:78px 0;}
+  .nav{
+    position:fixed;top:0;right:-100%;width:78%;max-width:320px;height:100vh;
+    flex-direction:column;align-items:flex-start;justify-content:center;gap:28px;
+    background:var(--dark-2);padding:40px;transition:right .35s ease;z-index:99;
+  }
+  .nav.open{right:0;}
+  .nav a{font-size:18px;}
+  .header__cta{display:none;}
+  .nav-toggle{display:flex;z-index:100;}
+  .nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nav-toggle.open span:nth-child(2){opacity:0;}
+  .nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .hero{min-height:auto;padding:120px 0 70px;}
+  .hero__cta .btn{flex:1;}
+  .hero__float--1{left:0;}
+  .hero__float--2{right:0;}
+  .ba-grid,.course-grid,.story-grid,.story-stats,.feat-grid{grid-template-columns:1fr;}
+  .section-head{margin-bottom:44px;}
+  .compare-head,.compare-row{grid-template-columns:1fr;}
+  .compare-row{gap:8px;margin-bottom:6px;}
+  .form-card{padding:26px 22px;}
+  .form-row{grid-template-columns:1fr;gap:18px;}
+  .field-email{grid-template-columns:1fr;gap:8px;}
+  .field-email .at{display:none;}
+  .consult-visual .cv-title{text-align:left;}
+  .cv-stage{max-width:280px;}
+  .float-cta{left:14px;right:14px;bottom:14px;transform:translateY(160%);padding:8px;gap:7px;border-radius:18px;width:auto;max-width:none;}
+  .float-cta.show{transform:translateY(0);}
+  .float-cta__notice{display:none;}
+  .float-cta__btn{flex:1;padding:14px 6px;font-size:15px;text-align:center;justify-content:center;}
+  .footer__top{flex-direction:column;}
+  .footer__links{gap:36px;}
+  body{padding-bottom:84px;}
+}
+@media(max-width:420px){
+  .container{padding:0 18px;}
+  .hero__badges{gap:10px;}
+  .trust{min-width:calc(50% - 7px);flex:1;}
+}
+
+/* ===================================================
+   ★ [크기 극대화 + 300px 고정] 내부 공백 최소화로 시안 매칭
+   =================================================== */
+#why-us .feat-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 20px !important;
+  max-width: 1180px !important;
+  margin: 0 auto !important;
+  padding: 0 24px !important;
+}
+
+#why-us .feat-card {
+  position: relative !important;
+  overflow: hidden !important;
+  min-height: 280px !important;
+  padding: 32px 26px !important;
+  border-radius: 22px !important;
+  background: #FFFFFF !important;
+  border: 1px solid #EAEFF5 !important;
+  box-shadow: 0 16px 40px rgba(14, 23, 38, 0.03), 0 2px 6px rgba(14, 23, 38, 0.02) !important;
+  text-align: left !important;
+  display: flex !important;
+  flex-direction: column !important;
+  transition: transform .3s ease, box-shadow .3s ease !important;
+}
+
+#why-us .feat-card:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 20px 48px rgba(45, 140, 230, 0.08) !important;
+}
+
+/* ★ 대형 워터마크: 다시 커진 아이콘 오른편 여백 공간에 이쁘게 수평 안착 */
+#why-us .feat-card__watermark {
+  position: absolute !important;
+  top: 58px !important;
+  left: 52% !important;
+  right: auto !important;        
+  width: auto !important;
+  display: inline-block !important;
+  text-align: left !important;   
+  
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 100px !important;
+  font-weight: 800 !important;
+  line-height: 0.8 !important;   
+  letter-spacing: -0.05em !important;
+  
+  /* 하단 부드러운 화이트 페이드아웃 그라데이션 */
+  background: linear-gradient(to bottom, #E2EDF8 30%, rgba(255, 255, 255, 0) 95%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  
+  z-index: 0 !important;
+  pointer-events: none !important;
+  user-select: none !important;
+}
+
+#why-us .feat-card > *:not(.feat-card__watermark) {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* 작은 파란 숫자 */
+#why-us .feat-card__num {
+  font-size: 18px !important;
+  font-weight: 800 !important;
+  color: var(--primary) !important;
+  margin: 0 0 4px 0 !important; 
+  line-height: 1 !important;
+  text-align: left !important;
+  display: block !important;
+}
+
+/* ★ 아이콘 크기 다시 시원하게 확대! */
+#why-us .feat-card__icon {
+  width: 64px !important;
+  height: 64px !important;
+  border-radius: 16px !important;
+  background: #EBF3FC !important;
+  display: grid !important;
+  place-items: center !important;
+  margin: 6px 0 18px 0 !important; 
+}
+
+#why-us .feat-card__icon img {
+  width: 80% !important;   
+  height: 80% !important;
+  object-fit: contain !important;
+}
+
+/* 영문 소제목 */
+#why-us .feat-card__eyebrow {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em !important;
+  color: #3B82F6 !important;
+  margin-bottom: 2px !important; 
+  line-height: 1 !important;
+  display: block !important;
+}
+
+/* ★ 메인 타이틀 크기 다시 확대! */
+#why-us .feat-card__title {
+  font-size: 21px !important; /* ★ 18px에서 21px로 선명하게 키움 */
+  font-weight: 800 !important;
+  color: #0E1726 !important;
+  margin-bottom: 6px !important;  
+  letter-spacing: -0.02em !important;
+  line-height: 1.25 !important; /* 타이틀 줄간격을 조여 세로 부피 최소화 */
+  display: block !important;
+}
+
+/* ★ 설명글 크기 확대 + 쫀쫀한 줄간격으로 절대 안 잘리게 방어 */
+#why-us .feat-card__desc {
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  color: #64748B !important;
+  display: block !important;
+}
+/* 섹션 배경 이미지 + 은은한 색조 구분 */
+#impact{background-image:url('images/graphics/bg_01.webp');}
+#why-us{background-image:url('images/graphics/bg_02.webp');}
+#stories{background-image:url('images/graphics/bg_03.webp');}
+</style>
+</head>
+<body>
+
+<!-- ===== 헤더 ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">
+      <span class="logo__mark">G</span>
+      그린AI캠퍼스
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#programs">과정 소개</a>
+      <a href="#why-ai">왜 AI 교육</a>
+      <a href="#stories">성과 사례</a>
+      <a href="#faq">FAQ</a>
+      <a href="#consult" class="btn btn--primary header__cta">지금 상담 예약하기</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== S1 히어로 ===== -->
+<section class="hero" id="top">
+  <div class="hero__bg">
+    <div class="hero__glow hero__glow--1"></div>
+    <div class="hero__glow hero__glow--2"></div>
+    <div class="hero__grid"></div>
+  </div>
+  <div class="container">
+    <div class="hero__inner">
+      <div class="hero__text">
+        <span class="hero__badge reveal in"><span class="dot"></span>울산 AI 전문교육기관 · 국비 100% 지원</span>
+        <h1 class="reveal in" data-d="1">AI는 도구가 아닙니다.<br><span class="grad">당신의 가능성</span>입니다.</h1>
+        <p class="hero__sub reveal in" data-d="2">기술을 배우는 것에서 끝내지 않습니다. 수업 첫날부터 결과물을 만들고, 당신의 다음 커리어를 설계하는 실전형 AI 교육을 시작하세요.</p>
+        <div class="hero__cta reveal in" data-d="3">
+          <a href="#consult" class="btn btn--primary btn--lg">무료 상담 예약하기</a>
+          <a href="tel:052-716-3199" class="btn btn--ghost btn--lg">📞 전화 문의</a>
+        </div>
+        <div class="hero__badges reveal in" data-d="4">
+          <div class="trust">
+            <span class="trust__num">2,400<span class="unit">+</span></span>
+            <span class="trust__label">누적 수료생</span>
+          </div>
+          <div class="trust">
+            <span class="trust__num">80<span class="unit">%</span></span>
+            <span class="trust__label">평균 취업률</span>
+          </div>
+          <div class="trust">
+            <span class="trust__num">100<span class="unit">%</span></span>
+            <span class="trust__label">국비 지원</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero__visual reveal in" data-d="2">
+    <img src="images/hero/hero-main.webp" alt="AI로 완성한 결과물 - 대시보드와 AI 프로젝트 화면" class="hero__img" />
+  </div>
+</section>
+
+<!-- ===== S2 효능감 임팩트 ===== -->
+<section class="section section--light" id="impact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Day 1 Result</span>
+      <h2 class="section-title">수업 첫날, <span class="accent">이런 결과물</span>을 만듭니다</h2>
+      <p class="section-desc">6개월을 기다리지 않습니다. AI를 활용하면 첫 수업부터 눈에 보이는 변화를 직접 만들어낼 수 있습니다.</p>
+    </div>
+    <div class="ba-grid">
+      <!-- Before/After 1: 셀카 → 아트워크 -->
+      <div class="ba-card reveal" data-d="1">
+        <span class="ba-card__tag">이미지 생성</span>
+        <div class="ba-flow">
+          <div class="ba-box ba-box--before">
+            <div class="ba-box__media"><img src="images/result/result-01-selfie.jpg" alt="평범한 셀카" /></div>
+            <span class="ba-box__label">평범한 셀카</span>
+          </div>
+          <div class="ba-arrow">→</div>
+          <div class="ba-box ba-box--after">
+            <div class="ba-box__media"><img src="images/result/result-02-artwork.jpg" alt="AI 아트워크" /></div>
+            <span class="ba-box__label">AI 아트워크</span>
+          </div>
+        </div>
+        <p class="ba-card__caption">사진 한 장이 <span>전문 아트워크</span>로</p>
+      </div>
+      <!-- Before/After 2: 메모 → 웹 -->
+      <div class="ba-card reveal" data-d="2">
+        <span class="ba-card__tag">웹 서비스</span>
+        <div class="ba-flow">
+          <div class="ba-box ba-box--before">
+            <div class="ba-box__media"><img src="images/result/result-03-memo.jpg" alt="짧은 메모" /></div>
+            <span class="ba-box__label">짧은 메모</span>
+          </div>
+          <div class="ba-arrow">→</div>
+          <div class="ba-box ba-box--after ba-box--pop">
+            <div class="ba-box__media"><img src="images/result/result-04-web.png" alt="동작하는 웹서비스" /></div>
+            <span class="ba-box__label">동작하는 웹</span>
+          </div>
+        </div>
+        <p class="ba-card__caption">아이디어 메모가 <span>실제 웹서비스</span>로</p>
+      </div>
+      <!-- Before/After 3: 글 → SNS -->
+      <div class="ba-card reveal" data-d="3">
+        <span class="ba-card__tag">콘텐츠</span>
+        <div class="ba-flow">
+          <div class="ba-box ba-box--before">
+            <div class="ba-box__media"><img src="images/result/result-05-text.jpg" alt="글 한 편" /></div>
+            <span class="ba-box__label">글 한 편</span>
+          </div>
+          <div class="ba-arrow">→</div>
+          <div class="ba-box ba-box--after ba-box--pop">
+            <div class="ba-box__media"><img src="images/result/result-06-sns.png" alt="SNS 콘텐츠 30개" /></div>
+            <span class="ba-box__label">SNS 30개</span>
+          </div>
+        </div>
+        <p class="ba-card__caption">글 하나가 <span>SNS 콘텐츠 30개</span>로</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S3 과정 카드 ===== -->
+<section class="section section--light-2" id="programs">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">AI Programs</span>
+      <h2 class="section-title">AI로 <span class="accent">이것이 가능</span>해집니다</h2>
+      <p class="section-desc">기능 암기가 아니라, 실제 결과물을 만드는 과정. 각 과정은 수업이 끝나면 손에 잡히는 포트폴리오를 남깁니다.</p>
+    </div>
+    <div class="course-grid">
+      <!-- 이미지 교체 영역: 과정 카드 1 -->
+      <article class="course-card reveal" data-d="1">
+        <div class="course-card__img"><img src="images/courses/course-01-shortform.jpg" alt="AI 숏폼 광고 &amp; 릴스 크리에이터" /></div>
+        <div class="course-card__body">
+          <p class="course-card__effect">한 아이디어를 광고형 숏폼·릴스 콘텐츠로 완성</p>
+          <h3 class="course-card__name">AI 숏폼 광고 &amp; 릴스 크리에이터</h3>
+          <div class="course-card__meta"><span>⏱ <b>3개월</b></span><span>💰 <b>국비 100%</b></span></div>
+          <a href="#consult" class="course-card__cta">숏폼 광고 만들기 →</a>
+        </div>
+      </article>
+      <!-- 이미지 교체 영역: 과정 카드 2 -->
+      <article class="course-card reveal" data-d="2">
+        <div class="course-card__img"><img src="images/courses/course-02-cinematic.jpg" alt="AI 시네마틱 영상편집 마스터" /></div>
+        <div class="course-card__body">
+          <p class="course-card__effect">프롬프트 한 줄로 시네마틱 영상과 CG 장면 구현</p>
+          <h3 class="course-card__name">AI 시네마틱 영상편집 마스터</h3>
+          <div class="course-card__meta"><span>⏱ <b>4개월</b></span><span>💰 <b>국비 100%</b></span></div>
+          <a href="#consult" class="course-card__cta">시네마틱 영상 제작하기 →</a>
+        </div>
+      </article>
+      <!-- 이미지 교체 영역: 과정 카드 3 -->
+      <article class="course-card reveal" data-d="3">
+        <div class="course-card__img"><img src="images/courses/course-03-content.jpg" alt="AI 콘텐츠 퍼포먼스 디자인 마스터" /></div>
+        <div class="course-card__body">
+          <p class="course-card__effect">메시지 하나를 성과형 콘텐츠 디자인으로 전환</p>
+          <h3 class="course-card__name">AI 콘텐츠 퍼포먼스 디자인 마스터</h3>
+          <div class="course-card__meta"><span>⏱ <b>5개월</b></span><span>💰 <b>국비 100%</b></span></div>
+          <a href="#consult" class="course-card__cta">성과형 콘텐츠 시작하기 →</a>
+        </div>
+      </article>
+      <!-- 이미지 교체 영역: 과정 카드 4 -->
+      <article class="course-card reveal" data-d="1">
+        <div class="course-card__img"><img src="images/courses/course-04-promotion.jpg" alt="AI 프로모션 디자인 워크숍" /></div>
+        <div class="course-card__body">
+          <p class="course-card__effect">아이디어를 즉시 홍보용 디자인 콘텐츠로 완성</p>
+          <h3 class="course-card__name">AI 프로모션 디자인 워크숍</h3>
+          <div class="course-card__meta"><span>⏱ <b>1개월</b></span><span>💰 <b>국비 100%</b></span></div>
+          <a href="#consult" class="course-card__cta">프로모션 디자인 만들기 →</a>
+        </div>
+      </article>
+      <!-- 이미지 교체 영역: 과정 카드 5 -->
+      <article class="course-card reveal" data-d="2">
+        <div class="course-card__img"><img src="images/courses/course-05-branding.jpg" alt="AI 브랜딩 시각편집 디자인" /></div>
+        <div class="course-card__body">
+          <p class="course-card__effect">브랜드 아이덴티티를 AI로 시각 편집디자인까지</p>
+          <h3 class="course-card__name">AI 브랜딩 시각편집 디자인</h3>
+          <div class="course-card__meta"><span>⏱ <b>4개월</b></span><span>💰 <b>국비 100%</b></span></div>
+          <a href="#consult" class="course-card__cta">브랜딩 디자인 시작하기 →</a>
+        </div>
+      </article>
+      <!-- 이미지 교체 영역: 과정 카드 6 -->
+      <article class="course-card reveal" data-d="3">
+        <div class="course-card__img"><img src="images/courses/course-06-youtube.jpg" alt="AI 마케팅 영상 &amp; 유튜브 숏폼 디렉팅" /></div>
+        <div class="course-card__body">
+          <p class="course-card__effect">채널 브랜딩부터 유튜브 숏폼 기획·디렉팅까지</p>
+          <h3 class="course-card__name">AI 마케팅 영상 &amp; 유튜브 숏폼 디렉팅</h3>
+          <div class="course-card__meta"><span>⏱ <b>3개월</b></span><span>💰 <b>국비 100%</b></span></div>
+          <a href="#consult" class="course-card__cta">영상 디렉팅 배우기 →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S4 왜 AI 교육인가 ===== -->
+<section class="section section--light" id="why-ai">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why AI Education</span>
+      <h2 class="section-title">기존 교육과 <span class="accent">근본적으로 다릅니다</span></h2>
+      <p class="section-desc">도구를 배우는 시대는 끝났습니다. 이제 AI를 부려서 목적을 달성하는 방법을 배웁니다.</p>
+    </div>
+    <div class="compare-wrap reveal" data-d="1">
+      <div class="compare-head">
+        <div class="compare-col-title compare-col-title--old">기존 교육</div>
+        <div class="compare-col-title compare-col-title--ai">AI 교육</div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-cell compare-cell--old"><span class="compare-cell__icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>6개월 훈련 후 포트폴리오</div>
+        <div class="compare-cell compare-cell--ai"><span class="compare-cell__icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>수업 첫날부터 <b>결과물 체감</b></div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-cell compare-cell--old"><span class="compare-cell__icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>도구 기능 암기 · 반복 실습</div>
+        <div class="compare-cell compare-cell--ai"><span class="compare-cell__icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>AI가 도구, <b>당신이 디렉터</b></div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-cell compare-cell--old"><span class="compare-cell__icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>기술 습득 · 자격증 취득</div>
+        <div class="compare-cell compare-cell--ai"><span class="compare-cell__icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>목적 달성</b>을 위한 AI 활용</div>
+      </div>
+      <div class="compare-row">
+        <div class="compare-cell compare-cell--old"><span class="compare-cell__icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>커리큘럼 이수가 목표</div>
+        <div class="compare-cell compare-cell--ai"><span class="compare-cell__icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12.5l4.5 4.5L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>즉각적 <b>효능감</b> 체험</div>
+      </div>
+    </div>
+    <div class="compare-msg reveal" data-d="2">
+      <p class="big">AI는 배워야 할 기술이 아니라,<br>목적 달성을 위한 <b>에이전트</b>입니다</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S5 왜 그린AI캠퍼스인가 ===== -->
+<section class="section section--light-2" id="why-us">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Why Green AI Campus</span>
+      <h2 class="section-title">그린AI캠퍼스를 <span class="accent">선택하는 이유</span></h2>
+      <p class="section-desc">온라인 영상이 아닌 실시간 오프라인 교육으로, 결과로 증명하는 4가지 차별점.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card reveal" data-d="1">
+        <span class="feat-card__watermark">01</span>
+        <div class="feat-card__num">01</div>
+        <div class="feat-card__icon"><img src="images/assets/reason-icon-practice.png" alt="오프라인 실습 아이콘" /></div>
+        <div class="feat-card__eyebrow">Practice</div>
+        <h3 class="feat-card__title">오프라인 실습</h3>
+        <p class="feat-card__desc">실시간 강의로 막히는 부분을 즉시 해결. 강사가 옆에서 직접 봐주는 현장 교육입니다.</p>
+      </div>
+      <div class="feat-card reveal" data-d="2">
+        <span class="feat-card__watermark">02</span>
+        <div class="feat-card__num">02</div>
+        <div class="feat-card__icon"><img src="images/assets/reason-icon-mentor.png" alt="현업 강사 아이콘" /></div>
+        <div class="feat-card__eyebrow">Mentor</div>
+        <h3 class="feat-card__title">현업 강사</h3>
+        <p class="feat-card__desc">실무 경력으로 검증된 전문가가 현장에서 쓰는 진짜 AI 활용법을 가르칩니다.</p>
+      </div>
+      <div class="feat-card reveal" data-d="3">
+        <span class="feat-card__watermark">03</span>
+        <div class="feat-card__num">03</div>
+        <div class="feat-card__icon"><img src="images/assets/reason-icon-career.png" alt="취업 연계 아이콘" /></div>
+        <div class="feat-card__eyebrow">Career</div>
+        <h3 class="feat-card__title">취업 연계</h3>
+        <p class="feat-card__desc">수료가 끝이 아닙니다. 포트폴리오 컨설팅부터 기업 연계까지 취업을 지원합니다.</p>
+      </div>
+      <div class="feat-card reveal" data-d="4">
+        <span class="feat-card__watermark">04</span>
+        <div class="feat-card__num">04</div>
+        <div class="feat-card__icon"><img src="images/assets/reason-icon-support.png" alt="국비 100% 아이콘" /></div>
+        <div class="feat-card__eyebrow">Support</div>
+        <h3 class="feat-card__title">국비 100%</h3>
+        <p class="feat-card__desc">국비지원 대상이라면 자부담 없이 무료. 비용 부담 없이 AI 역량을 키울 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S6 성공 스토리 ===== -->
+<section class="section section--light" id="stories">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Success Stories</span>
+      <h2 class="section-title">수강생이 <span class="accent">직접 증명</span>합니다</h2>
+      <p class="section-desc">비전공자에서 현업으로. 그린AI캠퍼스를 거쳐간 수강생들의 실제 이야기.</p>
+    </div>
+    <div class="story-stats reveal" data-d="1">
+      <div class="stat-card">
+        <div class="stat-card__icon"><img src="images/assets/stat-icon-graduates.png" alt="누적 수료생 아이콘" /></div>
+        <div class="stat-card__text"><div class="stat-card__num">2,400+</div><div class="stat-card__label">누적 수료생</div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__icon"><img src="images/assets/stat-icon-employment.png" alt="평균 취업률 아이콘" /></div>
+        <div class="stat-card__text"><div class="stat-card__num">80%</div><div class="stat-card__label">평균 취업률</div></div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card__icon"><img src="images/assets/stat-icon-rating.png" alt="강의 만족도 아이콘" /></div>
+        <div class="stat-card__text"><div class="stat-card__num">4.8/5</div><div class="stat-card__label">강의 만족도</div></div>
+      </div>
+    </div>
+    <div class="story-grid">
+      <!-- 이미지 교체 영역: 수강생 인터뷰 1 (사진은 아바타로 대체) -->
+      <article class="story-card reveal" data-d="1">
+        <p class="story-card__quote">완전 비전공자였는데, 첫 달부터 직접 만든 결과물이 쌓였어요. 포트폴리오 덕분에 콘텐츠 디자이너로 취업했습니다.</p>
+        <div class="story-card__person">
+          <div class="story-card__avatar"><img src="images/assets/student-avatar-1.png" alt="김○○ 수료생" /></div>
+          <div><div class="story-card__name">김○○ 수료생</div><div class="story-card__role">콘텐츠 디자인 과정 · 디자이너 취업</div></div>
+        </div>
+      </article>
+      <!-- 이미지 교체 영역: 수강생 인터뷰 2 -->
+      <article class="story-card reveal" data-d="2">
+        <p class="story-card__quote">직장 다니면서 들었는데 업무에 바로 적용됐어요. 반복하던 일이 줄고 AI 활용 역량으로 팀에서 인정받고 있습니다.</p>
+        <div class="story-card__person">
+          <div class="story-card__avatar"><img src="images/assets/student-avatar-2.png" alt="이○○ 수료생" /></div>
+          <div><div class="story-card__name">이○○ 수료생</div><div class="story-card__role">영상 디렉팅 과정 · 현직 마케터</div></div>
+        </div>
+      </article>
+      <!-- 이미지 교체 영역: 수강생 인터뷰 3 -->
+      <article class="story-card reveal" data-d="3">
+        <p class="story-card__quote">창업 준비 중이었는데 브랜딩부터 홍보물까지 직접 만들 수 있게 됐어요. 외주 비용을 아끼고 제 브랜드를 런칭했습니다.</p>
+        <div class="story-card__person">
+          <div class="story-card__avatar"><img src="images/assets/student-avatar-3.png" alt="박○○ 수료생" /></div>
+          <div><div class="story-card__name">박○○ 수료생</div><div class="story-card__role">브랜딩 디자인 과정 · 1인 창업</div></div>
+        </div>
+      </article>
+    </div>
+    <div class="logos reveal" data-d="2">
+      <p class="logos__label">수료생 취업·연계 기업</p>
+      <!-- 로고 교체 영역: 실제 기업 로고로 교체 -->
+      <div class="logos__row">
+        <span class="logo-chip">○○ 미디어</span>
+        <span class="logo-chip">○○ 스튜디오</span>
+        <span class="logo-chip">○○ 디자인</span>
+        <span class="logo-chip">○○ 에이전시</span>
+        <span class="logo-chip">○○ 크리에이티브</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S7 FAQ ===== -->
+<section class="section section--light-2" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="section-title">자주 묻는 <span class="accent">질문</span></h2>
+    </div>
+    <div class="faq-list">
+      <article class="faq-item active reveal" data-d="1">
+        <button class="faq-question" type="button">비전공자도 따라갈 수 있나요?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer__inner">네, 대부분의 수강생이 비전공자입니다. AI를 활용하기 때문에 복잡한 기술 지식 없이도 첫 수업부터 결과물을 만들 수 있도록 설계되어 있습니다.</div></div>
+      </article>
+      <article class="faq-item reveal" data-d="1">
+        <button class="faq-question" type="button">국비지원은 어떻게 받나요?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer__inner">국민내일배움카드 발급 후 신청하시면 됩니다. 자격 조건과 발급 절차는 상담 예약 시 현재 상황에 맞춰 자세히 안내해 드립니다.</div></div>
+      </article>
+      <article class="faq-item reveal" data-d="1">
+        <button class="faq-question" type="button">단기간에도 변화를 체감할 수 있나요?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer__inner">그렇습니다. 6개월 후 결과물이 아니라 수업 첫날부터 직접 만든 콘텐츠가 쌓입니다. 짧은 과정도 즉각적인 효능감을 목표로 구성되어 있습니다.</div></div>
+      </article>
+      <article class="faq-item reveal" data-d="1">
+        <button class="faq-question" type="button">취업 연계는 어떻게 진행되나요?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer__inner">수료 후 포트폴리오 컨설팅, 입사지원서 작성 지원, 기업 채용 연계까지 단계별로 취업을 지원합니다. 자세한 내용은 상담 시 안내드립니다.</div></div>
+      </article>
+      <article class="faq-item reveal" data-d="1">
+        <button class="faq-question" type="button">어떤 AI 도구를 배우나요?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer__inner">과정에 따라 다르지만 ChatGPT, Gemini, 이미지·영상 생성 AI, Canva 등 현업에서 실제로 쓰는 도구를 중심으로, 결과물을 만드는 데 필요한 활용법을 배웁니다.</div></div>
+      </article>
+      <article class="faq-item reveal" data-d="1">
+        <button class="faq-question" type="button">수업은 어디서 진행되나요?<span class="faq-icon">+</span></button>
+        <div class="faq-answer"><div class="faq-answer__inner">울산 캠퍼스에서 오프라인 실시간으로 진행됩니다. 위치와 시설은 상담 예약 후 안내해 드립니다.</div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== S8 최종 CTA ===== -->
+<section class="final-cta" id="consult">
+  <div class="final-cta__glow"></div>
+  <div class="container">
+    <div class="consult-shell reveal">
+      <div class="consult-visual">
+        <div class="cv-title">
+          <span class="eyebrow">Consultation</span>
+          <h2>내 상황에 맞는 과정을<br><span class="grad">빠르게 추천</span>받아보세요</h2>
+        </div>
+        <div class="cv-stage" id="cvStage">
+          <div class="cv-stage__ring"></div>
+          <div class="cv-stage__glow"></div>
+          <span class="cv-particle p1"></span>
+          <span class="cv-particle p2"></span>
+          <span class="cv-particle p3"></span>
+          <span class="cv-particle p4"></span>
+          <span class="cv-particle p5"></span>
+          <span class="cv-particle p6"></span>
+          <div class="cv-parallax" id="cvParallax">
+
+          <!-- 공용 그라데이션 정의 -->
+          <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+            <defs>
+              <linearGradient id="cvGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#8FCBFF"/>
+                <stop offset="50%" stop-color="#2D8CE6"/>
+                <stop offset="100%" stop-color="#1B6FC4"/>
+              </linearGradient>
+              <linearGradient id="cvGradSoft" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="rgba(143,203,255,0.45)"/>
+                <stop offset="100%" stop-color="rgba(45,140,230,0.12)"/>
+              </linearGradient>
+              <linearGradient id="iconGrad" x1="0.5" y1="0" x2="0.5" y2="1">
+                <stop offset="0%" stop-color="#BFE0FF"/>
+                <stop offset="45%" stop-color="#4FA3F0"/>
+                <stop offset="100%" stop-color="#1B6FC4"/>
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <!-- 기본: AI 노드 네트워크 (solid 고도화) -->
+          <!-- 기본: AI 노드 네트워크 (리디자인 고도화) -->
+          <div class="cv-scene active" data-scene="default">
+            <svg viewBox="0 0 200 200" fill="none">
+              <defs>
+                <radialGradient id="cvCore" cx="40%" cy="35%" r="70%">
+                  <stop offset="0%" stop-color="#BFE0FF"/>
+                  <stop offset="45%" stop-color="#2D8CE6"/>
+                  <stop offset="100%" stop-color="#0F4E8C"/>
+                </radialGradient>
+                <radialGradient id="cvNode" cx="38%" cy="32%" r="75%">
+                  <stop offset="0%" stop-color="#AED6FF"/>
+                  <stop offset="60%" stop-color="#3D8FE0"/>
+                  <stop offset="100%" stop-color="#1B6FC4"/>
+                </radialGradient>
+                <filter id="cvGlow" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="6" result="blur"/>
+                  <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+                <filter id="cvSoftGlow" x="-100%" y="-100%" width="300%" height="300%">
+                  <feGaussianBlur stdDeviation="14"/>
+                </filter>
+                <radialGradient id="cvHalo" cx="50%" cy="50%">
+                  <stop offset="0%" stop-color="#8FCBFF" stop-opacity="0.6"/>
+                  <stop offset="100%" stop-color="#8FCBFF" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+
+              <!-- 배경 입자 -->
+              <g opacity=".7">
+                <circle cx="30" cy="102" r="1.5" fill="#8FCBFF"/>
+                <circle cx="56" cy="30" r="2" fill="#5BAEF5"/>
+                <circle cx="170" cy="42" r="2" fill="#8FCBFF"/>
+                <circle cx="178" cy="110" r="1.5" fill="#5BAEF5"/>
+                <circle cx="148" cy="168" r="2" fill="#8FCBFF"/>
+                <circle cx="62" cy="170" r="1.5" fill="#5BAEF5"/>
+              </g>
+
+              <!-- 회전 궤도 링 (3중) -->
+              <circle class="cv-spin" cx="100" cy="100" r="82" stroke="rgba(143,203,255,0.12)" stroke-width="1" fill="none"/>
+              <circle class="cv-spin-rev" cx="100" cy="100" r="64" stroke="rgba(91,174,245,0.15)" stroke-dasharray="3 12" stroke-width="2" fill="none"/>
+              <circle cx="100" cy="100" r="92" fill="none" stroke="rgba(143,203,255,0.06)" stroke-width="1"/>
+
+              <g class="cv-float">
+                <!-- 연결선 (Flow Line) -->
+                <g opacity="0.8">
+                  <line x1="100" y1="100" x2="42" y2="54" stroke="url(#cvGrad)" stroke-width="3" stroke-linecap="round"/>
+                  <line x1="100" y1="100" x2="158" y2="50" stroke="url(#cvGrad)" stroke-width="3" stroke-linecap="round"/>
+                  <line x1="100" y1="100" x2="44" y2="148" stroke="url(#cvGrad)" stroke-width="3" stroke-linecap="round"/>
+                  <line x1="100" y1="100" x2="156" y2="146" stroke="url(#cvGrad)" stroke-width="3" stroke-linecap="round"/>
+                </g>
+
+                <!-- 흐르는 데이터 포인트 -->
+                <circle class="cv-drift" cx="74" cy="79" r="2.5" fill="#8FCBFF"/>
+                <circle class="cv-drift d1" cx="128" cy="76" r="2.5" fill="#8FCBFF"/>
+                <circle class="cv-drift d2" cx="76" cy="124" r="2.5" fill="#8FCBFF"/>
+                <circle class="cv-drift d3" cx="126" cy="122" r="2.5" fill="#8FCBFF"/>
+
+                <!-- 바깥 노드 (Light Node) -->
+                <g filter="url(#cvGlow)">
+                  <circle class="cv-pulse" cx="42" cy="54" r="12" fill="url(#cvNode)"/>
+                  <circle cx="42" cy="54" r="5" fill="rgba(255,255,255,.18)"/>
+                  <circle cx="39" cy="50" r="2.8" fill="#fff"/>
+                </g>
+                <g filter="url(#cvGlow)">
+                  <circle class="cv-pulse d1" cx="158" cy="50" r="12" fill="url(#cvNode)"/>
+                  <circle cx="158" cy="50" r="5" fill="rgba(255,255,255,.18)"/>
+                  <circle cx="155" cy="46" r="2.8" fill="#fff"/>
+                </g>
+                <g filter="url(#cvGlow)">
+                  <circle class="cv-pulse d2" cx="44" cy="148" r="12" fill="url(#cvNode)"/>
+                  <circle cx="44" cy="148" r="5" fill="rgba(255,255,255,.18)"/>
+                  <circle cx="41" cy="144" r="2.8" fill="#fff"/>
+                </g>
+                <g filter="url(#cvGlow)">
+                  <circle class="cv-pulse d3" cx="156" cy="146" r="12" fill="url(#cvNode)"/>
+                  <circle cx="156" cy="146" r="5" fill="rgba(255,255,255,.18)"/>
+                  <circle cx="153" cy="142" r="2.8" fill="#fff"/>
+                </g>
+
+                <!-- 중심 코어 (Orb / Energy Core) -->
+                <circle cx="100" cy="100" r="58" fill="url(#cvHalo)" opacity=".65" filter="url(#cvSoftGlow)"/>
+                <circle cx="100" cy="100" r="46" fill="none" stroke="rgba(143,203,255,.18)" stroke-width="8"/>
+                <circle cx="100" cy="100" r="34" fill="url(#cvCore)" filter="url(#cvGlow)"/>
+                <circle cx="100" cy="100" r="24" fill="rgba(255,255,255,.08)"/>
+                <ellipse cx="92" cy="86" rx="14" ry="8" fill="rgba(255,255,255,.32)"/>
+                <path class="cv-twinkle" d="M100 82 L104 96 L118 100 L104 104 L100 118 L96 104 L82 100 L96 96 Z" fill="#fff"/>
+              </g>
+            </svg>
+            <div class="cv-label">AI가 당신의 가능성을 <span>연결</span>합니다</div>
+          </div>
+
+          <!-- 이름: 사람 (Heroicons) -->
+          <!-- 이름: 사람 (리디자인 고도화) -->
+          <div class="cv-scene" data-scene="name">
+            <svg viewBox="0 0 200 200" fill="none">
+              <circle class="cv-spin" cx="100" cy="100" r="74" stroke="rgba(91,174,245,0.22)" stroke-dasharray="10 12" stroke-width="1.5" fill="none"/>
+              <circle class="cv-spin-rev" cx="100" cy="100" r="58" stroke="rgba(143,203,255,0.14)" stroke-dasharray="4 10" stroke-width="1" fill="none"/>
+              <g class="cv-float">
+                <g transform="translate(52,52) scale(4)" filter="url(#cvGlow)">
+                  <path fill="url(#iconGrad)" fill-rule="evenodd" d="M7.5 6a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM3.751 20.105a8.25 8.25 0 0 1 16.498 0 .75.75 0 0 1-.437.695A18.683 18.683 0 0 1 12 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 0 1-.437-.695Z" clip-rule="evenodd"/>
+                </g>
+              </g>
+              <circle class="cv-pulse" cx="156" cy="58" r="6" fill="url(#cvGrad)"/>
+              <circle class="cv-pulse d2" cx="44" cy="64" r="5" fill="url(#cvGrad)"/>
+              <circle class="cv-pulse d1" cx="150" cy="148" r="4" fill="#5BAEF5"/>
+            </svg>
+            <div class="cv-label">반갑습니다, <span>누구</span>신가요?</div>
+          </div>
+
+          <!-- 전화: 휴대폰 + 신호 (아이콘 그라데이션·글로우) -->
+          <div class="cv-scene" data-scene="phone">
+            <svg viewBox="0 0 200 200" fill="none">
+              <circle class="cv-spin" cx="100" cy="100" r="74" stroke="rgba(91,174,245,0.22)" stroke-dasharray="10 12" stroke-width="1.5" fill="none"/>
+              <circle class="cv-spin-rev" cx="100" cy="100" r="58" stroke="rgba(143,203,255,0.14)" stroke-dasharray="4 10" stroke-width="1" fill="none"/>
+              <g class="cv-float">
+                <g transform="translate(64,52) scale(4)" filter="url(#cvGlow)">
+                  <path fill="url(#iconGrad)" d="M10.5 18.75a.75.75 0 0 0 0 1.5h3a.75.75 0 0 0 0-1.5h-3Z"/>
+                  <path fill="url(#iconGrad)" fill-rule="evenodd" d="M8.625.75A3.375 3.375 0 0 0 5.25 4.125v15.75a3.375 3.375 0 0 0 3.375 3.375h6.75a3.375 3.375 0 0 0 3.375-3.375V4.125A3.375 3.375 0 0 0 15.375.75h-6.75ZM7.5 4.125C7.5 3.504 8.004 3 8.625 3H9.75v.375c0 .621.504 1.125 1.125 1.125h2.25c.621 0 1.125-.504 1.125-1.125V3h1.125c.621 0 1.125.504 1.125 1.125v15.75c0 .621-.504 1.125-1.125 1.125h-6.75A1.125 1.125 0 0 1 7.5 19.875V4.125Z" clip-rule="evenodd"/>
+                </g>
+              </g>
+              <path class="cv-pulse" d="M150 78 a32 32 0 0 1 0 44" stroke="url(#cvGrad)" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path class="cv-pulse d1" d="M162 64 a50 50 0 0 1 0 72" stroke="rgba(91,174,245,0.55)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <path class="cv-pulse d2" d="M174 50 a68 68 0 0 1 0 100" stroke="rgba(91,174,245,0.3)" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </svg>
+            <div class="cv-label">가장 빠르게 <span>연락</span>드릴게요</div>
+          </div>
+
+          <!-- 이메일: 봉투 (아이콘 그라데이션·글로우) -->
+          <div class="cv-scene" data-scene="email">
+            <svg viewBox="0 0 200 200" fill="none">
+              <circle class="cv-spin" cx="100" cy="100" r="74" stroke="rgba(91,174,245,0.18)" stroke-dasharray="6 14" stroke-width="1.5" fill="none"/>
+              <circle class="cv-spin-rev" cx="100" cy="100" r="58" stroke="rgba(143,203,255,0.12)" stroke-dasharray="4 10" stroke-width="1" fill="none"/>
+              <g class="cv-float">
+                <g transform="translate(52,58) scale(4)" filter="url(#cvGlow)">
+                  <path fill="url(#iconGrad)" d="M1.5 8.67v8.58a3 3 0 0 0 3 3h15a3 3 0 0 0 3-3V8.67l-8.928 5.493a3 3 0 0 1-3.144 0L1.5 8.67Z"/>
+                  <path fill="url(#iconGrad)" d="M22.5 6.908V6.75a3 3 0 0 0-3-3h-15a3 3 0 0 0-3 3v.158l9.714 5.978a1.5 1.5 0 0 0 1.572 0L22.5 6.908Z"/>
+                </g>
+              </g>
+              <circle class="cv-pulse" cx="100" cy="40" r="5" fill="url(#cvGrad)"/>
+              <circle class="cv-pulse d1" cx="156" cy="44" r="4" fill="#5BAEF5"/>
+              <circle class="cv-pulse d2" cx="46" cy="46" r="4" fill="#5BAEF5"/>
+            </svg>
+            <div class="cv-label">상담 내용을 <span>이메일</span>로도</div>
+          </div>
+
+          <!-- 목표: 발표 차트 (아이콘 그라데이션·글로우) -->
+          <div class="cv-scene" data-scene="goal">
+            <svg viewBox="0 0 200 200" fill="none">
+              <circle class="cv-spin" cx="100" cy="100" r="76" stroke="rgba(91,174,245,0.16)" stroke-dasharray="8 12" stroke-width="1.5" fill="none"/>
+              <circle class="cv-spin-rev" cx="100" cy="100" r="60" stroke="rgba(143,203,255,0.12)" stroke-dasharray="4 9" stroke-width="1" fill="none"/>
+              <g class="cv-float">
+                <g transform="translate(52,52) scale(4)" filter="url(#cvGlow)">
+                  <path fill="url(#iconGrad)" fill-rule="evenodd" d="M2.25 2.25a.75.75 0 0 0 0 1.5H3v10.5a3 3 0 0 0 3 3h1.21l-1.172 3.513a.75.75 0 0 0 1.424.474l.329-.987h8.418l.33.987a.75.75 0 0 0 1.422-.474l-1.17-3.513H18a3 3 0 0 0 3-3V3.75h.75a.75.75 0 0 0 0-1.5H2.25Zm6.54 15h6.42l.5 1.5H8.29l.5-1.5Zm8.085-8.995a.75.75 0 1 0-.75-1.299 12.81 12.81 0 0 0-3.558 3.05L11.03 8.47a.75.75 0 0 0-1.06 0l-3 3a.75.75 0 1 0 1.06 1.06l2.47-2.47 1.617 1.618a.75.75 0 0 0 1.146-.102 11.312 11.312 0 0 1 3.612-3.321Z" clip-rule="evenodd"/>
+                </g>
+              </g>
+              <circle class="cv-pulse" cx="158" cy="62" r="5" fill="url(#cvGrad)"/>
+              <circle class="cv-pulse d2" cx="44" cy="150" r="4" fill="#5BAEF5"/>
+            </svg>
+            <div class="cv-label">당신의 <span>목표</span>를 향해</div>
+          </div>
+
+          <!-- 내용: 채팅 말풍선 (아이콘 그라데이션·글로우) -->
+          <div class="cv-scene" data-scene="message">
+            <svg viewBox="0 0 200 200" fill="none">
+              <circle class="cv-spin" cx="100" cy="100" r="74" stroke="rgba(91,174,245,0.18)" stroke-dasharray="6 14" stroke-width="1.5" fill="none"/>
+              <circle class="cv-spin-rev" cx="100" cy="100" r="58" stroke="rgba(143,203,255,0.12)" stroke-dasharray="4 10" stroke-width="1" fill="none"/>
+              <g class="cv-float">
+                <g transform="translate(52,52) scale(4)" filter="url(#cvGlow)">
+                  <path fill="url(#iconGrad)" fill-rule="evenodd" d="M12 2.25c-2.429 0-4.817.178-7.152.521C2.87 3.061 1.5 4.795 1.5 6.741v6.018c0 1.946 1.37 3.68 3.348 3.97.877.129 1.761.234 2.652.316V21a.75.75 0 0 0 1.28.53l4.184-4.183a.39.39 0 0 1 .266-.112c2.006-.05 3.982-.22 5.922-.506 1.978-.29 3.348-2.023 3.348-3.97V6.741c0-1.947-1.37-3.68-3.348-3.97A49.145 49.145 0 0 0 12 2.25ZM8.25 8.625a1.125 1.125 0 1 0 0 2.25 1.125 1.125 0 0 0 0-2.25Zm2.625 1.125a1.125 1.125 0 1 1 2.25 0 1.125 1.125 0 0 1-2.25 0Zm4.875-1.125a1.125 1.125 0 1 0 0 2.25 1.125 1.125 0 0 0 0-2.25Z" clip-rule="evenodd"/>
+                </g>
+              </g>
+              <circle class="cv-pulse" cx="156" cy="150" r="5" fill="url(#cvGrad)"/>
+              <circle class="cv-pulse d2" cx="46" cy="56" r="4" fill="#5BAEF5"/>
+            </svg>
+            <div class="cv-label">무엇이든 <span>편하게</span> 남겨주세요</div>
+          </div>
+          </div><!-- /.cv-parallax -->
+        </div>
+      </div>
+
+      <form class="form-card" action="#" method="post" id="consultForm">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">이름<span class="req">*</span></label>
+            <input id="name" name="name" type="text" placeholder="이름을 입력해 주세요" />
+          </div>
+          <div class="field">
+            <label for="phone">전화번호<span class="req">*</span></label>
+            <input id="phone" name="phone" type="tel" placeholder="010-1234-5678" />
+          </div>
+        </div>
+
+        <div class="field field--full">
+          <label for="email">이메일</label>
+          <div class="field-email">
+            <input id="email" name="email_id" type="text" placeholder="이메일을 입력해 주세요" />
+            <span class="at">@</span>
+            <input id="email_domain" name="email_domain" type="text" placeholder="직접 입력" />
+            <select id="email_select" name="email_select" aria-label="이메일 도메인 선택">
+              <option value="">직접 입력</option>
+              <option value="naver.com">naver.com</option>
+              <option value="gmail.com">gmail.com</option>
+              <option value="daum.net">daum.net</option>
+              <option value="kakao.com">kakao.com</option>
+              <option value="nate.com">nate.com</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field field--full">
+          <label for="goal">현재 목표</label>
+          <select id="goal" name="goal">
+            <option value="">선택해 주세요</option>
+            <option>취업 준비</option>
+            <option>이직 준비</option>
+            <option>실무 역량 강화</option>
+            <option>자영업 / 창업 활용</option>
+            <option>기타</option>
+          </select>
+        </div>
+
+        <div class="field field--full">
+          <label for="message">문의 내용</label>
+          <textarea id="message" name="message" placeholder="궁금하신 내용을 자유롭게 작성해 주세요"></textarea>
+        </div>
+
+        <div class="agree-box">
+          <div class="agree-head" id="agreeHead">
+            <label for="agree"><input id="agree" name="agree" type="checkbox" />개인정보 수집·이용 동의 <span class="req">(필수)</span></label>
+            <span class="faq-icon" style="width:26px;height:26px;font-size:17px;background:rgba(45,140,230,0.1);color:var(--primary);">+</span>
+          </div>
+          <div class="agree-body" id="agreeBody" style="display:none;">
+            그린AI캠퍼스는 온라인 상담을 위해 아래와 같이 개인정보를 수집합니다. 회원은 개인정보 수집 동의를 거부할 수 있으며, 동의 거부 시 온라인 상담 이용이 제한될 수 있습니다.<br><br>
+            <b>수집 항목</b> : 이름, 전화번호, 이메일 주소<br>
+            <b>수집 및 이용 목적</b> : 본인확인 및 고객 상담<br>
+            <b>보유 및 이용기간</b> : 상담 완료 후 3년간 보관하며, 이후 지체 없이 파기됩니다.
+          </div>
+        </div>
+
+        <button type="submit" class="form-submit">지금 상담 예약하기</button>
+        <p class="form-note">간단한 정보만 남겨주시면 빠르게 연락드리겠습니다.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="#" class="logo"><span class="logo__mark">G</span>그린AI캠퍼스</a>
+        <p>울산 AI 전문교육기관. 수업 첫날부터 결과물을 만드는 실전형 AI 교육으로, 당신의 다음 커리어를 설계합니다.</p>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <h4>과정</h4>
+          <a href="#programs">전체 과정</a>
+          <a href="#why-ai">왜 AI 교육인가</a>
+          <a href="#stories">성과 사례</a>
+        </div>
+        <div class="footer__col">
+          <h4>안내</h4>
+          <a href="#faq">자주 묻는 질문</a>
+          <a href="#consult">상담 예약</a>
+          <a href="tel:052-716-3199">전화 문의</a>
+        </div>
+        <div class="footer__col">
+          <h4>상담</h4>
+          <a href="tel:052-716-3199">052-716-3199</a>
+          <a href="#">평일 09:00 ~ 22:30</a>
+          <a href="#">토요일 09:00 ~ 18:30</a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__bottom">© 2026 그린AI캠퍼스 (Green AI Campus). All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ===== F 플로팅 퀵 바 ===== -->
+<div class="float-cta" id="floatCta">
+  <span class="float-cta__notice"><span class="dot"></span>국비 100% 지원 과정, 지금 상담 가능!</span>
+  <a href="tel:052-716-3199" class="btn float-cta__btn float-cta__btn--line">📞 전화 상담</a>
+  <a href="#" class="btn float-cta__btn float-cta__btn--line">💬 카톡 상담</a>
+  <a href="#consult" class="btn float-cta__btn float-cta__btn--primary">상담 예약하기</a>
+</div>
+
+<script>
+// 헤더 스크롤
+const header=document.getElementById('header');
+const floatCta=document.getElementById('floatCta');
+function onScroll(){
+  const y=window.scrollY;
+  header.classList.toggle('scrolled',y>40);
+  floatCta.classList.toggle('show',y>600);
+}
+window.addEventListener('scroll',onScroll,{passive:true});
+onScroll();
+
+// 모바일 네비
+const navToggle=document.getElementById('navToggle');
+const nav=document.getElementById('nav');
+navToggle.addEventListener('click',()=>{
+  nav.classList.toggle('open');
+  navToggle.classList.toggle('open');
+});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+  nav.classList.remove('open');navToggle.classList.remove('open');
+}));
+
+// FAQ 아코디언
+document.querySelectorAll('.faq-question').forEach(q=>{
+  q.addEventListener('click',()=>{
+    const item=q.closest('.faq-item');
+    const active=item.classList.contains('active');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('active'));
+    if(!active)item.classList.add('active');
+  });
+});
+
+// 이메일 도메인 셀렉트 → 입력칸 자동 채움
+const emailSelect=document.getElementById('email_select');
+const emailDomain=document.getElementById('email_domain');
+if(emailSelect&&emailDomain){
+  emailSelect.addEventListener('change',()=>{
+    if(emailSelect.value){
+      emailDomain.value=emailSelect.value;
+      emailDomain.setAttribute('readonly','readonly');
+    }else{
+      emailDomain.value='';
+      emailDomain.removeAttribute('readonly');
+      emailDomain.focus();
+    }
+  });
+}
+
+// 입력 필드 포커스 → 그래픽 씬 전환
+const cvStage=document.getElementById('cvStage');
+if(cvStage){
+  const scenes=cvStage.querySelectorAll('.cv-scene');
+  const showScene=(name)=>{
+    scenes.forEach(s=>s.classList.toggle('active',s.dataset.scene===name));
+  };
+  // 필드 id → 씬 이름 매핑
+  const map={name:'name',phone:'phone',email:'email',email_domain:'email',email_select:'email',goal:'goal',message:'message'};
+  Object.keys(map).forEach(id=>{
+    const el=document.getElementById(id);
+    if(el)el.addEventListener('focus',()=>showScene(map[id]));
+  });
+  // 폼 밖 클릭 시 기본 씬으로
+  document.addEventListener('focusin',(e)=>{
+    if(!e.target.closest('#consultForm'))showScene('default');
+  });
+  // 마우스 parallax (스테이지 위에서 그래픽이 살짝 따라 움직임)
+  const cvParallax=document.getElementById('cvParallax');
+  if(cvParallax&&window.matchMedia('(hover:hover)').matches){
+    cvStage.addEventListener('mousemove',(e)=>{
+      const r=cvStage.getBoundingClientRect();
+      const dx=((e.clientX-r.left)/r.width-0.5)*16;
+      const dy=((e.clientY-r.top)/r.height-0.5)*16;
+      cvParallax.style.transform=`translate(${dx}px,${dy}px) rotateY(${dx*0.4}deg) rotateX(${-dy*0.4}deg)`;
+    });
+    cvStage.addEventListener('mouseleave',()=>{cvParallax.style.transform='';});
+  }
+}
+
+// 약관 동의 펼치기 (체크박스/라벨 클릭은 제외)
+const agreeHead=document.getElementById('agreeHead');
+const agreeBody=document.getElementById('agreeBody');
+if(agreeHead){
+  agreeHead.addEventListener('click',(e)=>{
+    if(e.target.id==='agree'||e.target.closest('label'))return;
+    const open=agreeBody.style.display!=='none';
+    agreeBody.style.display=open?'none':'block';
+    const ic=agreeHead.querySelector('.faq-icon');
+    if(ic)ic.textContent=open?'+':'−';
+  });
+}
+
+// 상담 폼 제출 (데모)
+const consultForm=document.getElementById('consultForm');
+if(consultForm){
+  consultForm.addEventListener('submit',(e)=>{
+    e.preventDefault();
+    const agree=document.getElementById('agree');
+    if(!agree.checked){alert('개인정보 수집·이용에 동의해 주세요.');return;}
+    alert('상담 신청이 접수되었습니다. 빠르게 연락드리겠습니다!');
+    consultForm.reset();
+  });
+}
+
+// 스크롤 페이드인
+const io=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
